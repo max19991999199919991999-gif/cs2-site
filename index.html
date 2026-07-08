@@ -1,18 +1,47 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>OLD STARS CS2</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-	<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-<li class="nav-item">
+
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand logo" href="#">
+            OLD <span>STARS</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Главная</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Серверы</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Статистика</a>
+                </li>
+
+                <li class="nav-item">
                     <a class="nav-link" href="#">Донат</a>
                 </li>
 
@@ -26,7 +55,7 @@
 
             </ul>
 
-            <a href="#" class="steam-login ms-4">
+            <a class="steam-btn ms-lg-4" href="#">
 
                 <i class="bi bi-steam"></i>
 
@@ -37,11 +66,35 @@
         </div>
 
     </div>
-
 </nav>
 
-<script src="js/script.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+<section class="hero">
 
+    <div class="container hero-content">
+
+        <h1>OLD STARS</h1>
+
+        <h2>COUNTER-STRIKE 2</h2>
+
+        <p>
+            Современный игровой проект с уникальными режимами,
+            приятной атмосферой и честной игрой.
+        </p>
+
+        <a class="hero-btn" href="#">
+
+            <i class="bi bi-steam"></i>
+
+            Авторизация Steam
+
+        </a>
+
+    </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
 </html>
